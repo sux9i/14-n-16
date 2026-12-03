@@ -7,7 +7,7 @@ double* full_elements(double* ptr_array, int n)
     int i;
     for (i = 0; i < n; i++)
     {
-        printf("Введите элемент массива: ");
+        printf("Р’РІРµРґРёС‚Рµ СЌР»РµРјРµРЅС‚ РјР°СЃСЃРёРІР°: ");
         scanf_s("%lf", &ptr_array[i]);
     }
 
@@ -41,7 +41,7 @@ double* calc_elements(double* ptr_array, int n)
     {
         sum = sum + ptr_array[i];
     }
-    printf("Сумма элементов между первым и последним положительными: %lf\n", sum);
+    printf("РЎСѓРјРјР° СЌР»РµРјРµРЅС‚РѕРІ РјРµР¶РґСѓ РїРµСЂРІС‹Рј Рё РїРѕСЃР»РµРґРЅРёРј РїРѕР»РѕР¶РёС‚РµР»СЊРЅС‹РјРё: %lf\n", sum);
     return ptr_array;
 }
 double sum_elements(double* ptr_array, int begin, int end)
@@ -86,25 +86,25 @@ int main()
     int size;
     int begin, end, index, k;
     double sum, element, max;
-    printf("Введите размер массива > ");
+    printf("Р’РІРµРґРёС‚Рµ СЂР°Р·РјРµСЂ РјР°СЃСЃРёРІР° > ");
     scanf_s("%d", &size);
     full_elements(array, size);
-    printf("\nИсходный массив:\n");
+    printf("\nРСЃС…РѕРґРЅС‹Р№ РјР°СЃСЃРёРІ:\n");
     put_elements(array, size);
     calc_elements(array, size);
-    printf("\nВведите начальный индекс: ");
+    printf("\nР’РІРµРґРёС‚Рµ РЅР°С‡Р°Р»СЊРЅС‹Р№ РёРЅРґРµРєСЃ: ");
     scanf_s("%d", &begin);
-    printf("Введите конечный индекс: ");
+    printf("Р’РІРµРґРёС‚Рµ РєРѕРЅРµС‡РЅС‹Р№ РёРЅРґРµРєСЃ: ");
     scanf_s("%d", &end);
     sum = sum_elements(array, begin, end);
-    printf("Сумма элементов: %lf\n", sum);
-    printf("\nВведите нужный элемент: ");
+    printf("РЎСѓРјРјР° СЌР»РµРјРµРЅС‚РѕРІ: %lf\n", sum);
+    printf("\nР’РІРµРґРёС‚Рµ РЅСѓР¶РЅС‹Р№ СЌР»РµРјРµРЅС‚: ");
     scanf_s("%lf", &element);
     index = find_element(array, size, element);
-    printf("Индекс найденного элемента: %d\n", index);
-    printf("\nВведите позицию K: ");
+    printf("РРЅРґРµРєСЃ РЅР°Р№РґРµРЅРЅРѕРіРѕ СЌР»РµРјРµРЅС‚Р°: %d\n", index);
+    printf("\nР’РІРµРґРёС‚Рµ РїРѕР·РёС†РёСЋ K: ");
     scanf_s("%d", &k);
     max = max_element(array, k);
-    printf("Максимальный элемент: %lf\n", max);
+    printf("РњР°РєСЃРёРјР°Р»СЊРЅС‹Р№ СЌР»РµРјРµРЅС‚: %lf\n", max);
     return 0;
 }
