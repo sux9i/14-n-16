@@ -1,30 +1,31 @@
 #include <stdio.h>
 #include <stdlib.h>
-int main() {
+#include <locale.h>
+int main() 
+{
+    setlocale(LC_ALL, "Russian");
     int n;
-    printf("Введите размер массивов: ");
+    printf("Р’РІРµРґРёС‚Рµ СЂР°Р·РјРµСЂ РјР°СЃСЃРёРІРѕРІ: ");
     scanf_s("%d", &n);
     int* a = calloc(n, sizeof(int));
     int* b = calloc(n, sizeof(int));
     int* d = calloc(n, sizeof(int));
-    printf("Введите массив a:\n");
+    printf("Р’РІРµРґРёС‚Рµ РјР°СЃСЃРёРІ a:\n");
     for (int i = 0; i < n; i++)
-        scanf_S("%d", &a[i]);
-    printf("Введите массив b:\n");
+    scanf_s("%d", &a[i]);
+    printf("Р’РІРµРґРёС‚Рµ РјР°СЃСЃРёРІ b:\n");
     for (int i = 0; i < n; i++)
-        scanf_s("%d", &b[i]);
+    scanf_s("%d", &b[i]);
     for (int i = 0; i < n; i++) {
         if (i % 2 == 0)
             d[i] = a[i];
         else
-            d[i] = b[i]; 
+            d[i] = b[i];
     }
-
-    printf("Массив d:\n");
+    printf("РњР°СЃСЃРёРІ d:\n");
     for (int i = 0; i < n; i++)
         printf("%d ", d[i]);
     printf("\n");
-
     free(a);
     free(b);
     free(d);
