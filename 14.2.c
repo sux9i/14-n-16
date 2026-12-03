@@ -10,9 +10,9 @@ double* full_elements(double* ptr_array, int n)
         printf("Введите элемент массива: ");
         scanf_s("%lf", &ptr_array[i]);
     }
-
     return ptr_array;
 }
+
 int put_elements(double* ptr_array, int n)
 {
     int i;
@@ -33,7 +33,6 @@ double* calc_elements(double* ptr_array, int n)
         {
             if (first == -1)
                 first = i;
-
             last = i;
         }
     }
@@ -66,25 +65,12 @@ int find_element(double* ptr_array, int n, double element)
     }
     return -1;
 }
-double max_element(double* ptr_array, int k)
-{
-    int i;
-    double max = ptr_array[0];
-    for (i = 1; i <= k; i++)
-    {
-        if (ptr_array[i] > max)
-        {
-            max = ptr_array[i];
-        }
-    }
-    return max;
-}
 int main()
 {
     double array[N];
     int size;
-    int begin, end, index, k;
-    double sum, element, max;
+    int begin, end, index;
+    double sum, element;
     printf("Введите размер массива > ");
     scanf_s("%d", &size);
     full_elements(array, size);
@@ -101,9 +87,5 @@ int main()
     scanf_s("%lf", &element);
     index = find_element(array, size, element);
     printf("Индекс найденного элемента: %d\n", index);
-    printf("\nВведите позицию K: ");
-    scanf_s("%d", &k);
-    max = max_element(array, k);
-    printf("Максимальный элемент: %lf\n", max);
     return 0;
 }
