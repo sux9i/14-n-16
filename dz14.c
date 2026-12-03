@@ -21,21 +21,21 @@ int main()
     double array[N];
     int size, k, i;
     double max;
-    printf("Ââåäèòå ðàçìåð ìàññèâà > ");
+    printf("Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ñ€Ð°Ð·Ð¼ÐµÑ€ Ð¼Ð°ÑÑÐ¸Ð²Ð° > ");
     scanf_s("%d", &size);
     for (i = 0; i < size; i++)
     {
-        printf("Ââåäèòå ýëåìåíò ìàññèâà: ");
+        printf("Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ð¼Ð°ÑÑÐ¸Ð²Ð°: ");
         scanf_s("%lf", &array[i]);
     }
-    printf("Èñõîäíûé ìàññèâ:\n");
+    printf("Ð˜ÑÑ…Ð¾Ð´Ð½Ñ‹Ð¹ Ð¼Ð°ÑÑÐ¸Ð²:\n");
     for (i = 0; i < size; i++)
     {
         printf("%lf ", array[i]);
     }
-    printf("\nÂâåäèòå ïîçèöèþ K: ");
+    printf("\nÐ’Ð²ÐµÐ´Ð¸Ñ‚Ðµ Ð¿Ð¾Ð·Ð¸Ñ†Ð¸ÑŽ K: ");
     scanf_s("%d", &k);
     max = max_element(array, size, k);
-    printf("\nÌàêñèìàëüíûé ýëåìåíò äî ïîçèöèè K: %lf\n", max);
+    printf("\nÐœÐ°ÐºÑÐ¸Ð¼Ð°Ð»ÑŒÐ½Ñ‹Ð¹ ÑÐ»ÐµÐ¼ÐµÐ½Ñ‚ Ð´Ð¾ Ð¿Ð¾Ð·Ð¸Ñ†Ð¸Ð¸ K: %lf\n", max);
     return 0;
 }
