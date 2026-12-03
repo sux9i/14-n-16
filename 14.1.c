@@ -7,7 +7,7 @@ double* full_elements(double* ptr_array, int n)
     int i;
     for (i = 0; i < n; i++)
     {
-        printf("Введите элемент массива: ");
+        printf("Р’РІРµРґРёС‚Рµ СЌР»РµРјРµРЅС‚ РјР°СЃСЃРёРІР°: ");
         scanf_s("%lf", &ptr_array[i]);
     }
     return ptr_array;
@@ -39,7 +39,7 @@ double* calc_elements(double* ptr_array, int n)
     {
         sum = sum + ptr_array[i];
     }
-    printf("Сумма элементов между первым и последним положительными: %lf\n", sum);
+    printf("РЎСѓРјРјР° СЌР»РµРјРµРЅС‚РѕРІ РјРµР¶РґСѓ РїРµСЂРІС‹Рј Рё РїРѕСЃР»РµРґРЅРёРј РїРѕР»РѕР¶РёС‚РµР»СЊРЅС‹РјРё: %lf\n", sum);
     return ptr_array;
 }
 
@@ -48,10 +48,10 @@ int main()
     setlocale(LC_ALL, "Russian"); 
     double array[N];
     int size;
-    printf("Введите размер массива > ");
+    printf("Р’РІРµРґРёС‚Рµ СЂР°Р·РјРµСЂ РјР°СЃСЃРёРІР° > ");
     scanf_s("%d", &size);
     full_elements(array, size);
-    printf("Исходный массив:\n");
+    printf("РСЃС…РѕРґРЅС‹Р№ РјР°СЃСЃРёРІ:\n");
     put_elements(array, size);
     calc_elements(array, size);
     return 0;
