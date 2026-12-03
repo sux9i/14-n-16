@@ -7,7 +7,7 @@ double* full_elements(double* ptr_array, int size)
     int i;
     for (i = 0; i < size; i++)
     {
-        printf("Введите элемент массива: ");
+        printf("Р’РІРµРґРёС‚Рµ СЂР°Р·РјРµСЂ РјР°СЃСЃРёРІР°: ");
         scanf_s("%lf", &ptr_array[i]);
     }
     return ptr_array;
@@ -49,7 +49,7 @@ int main()
     double* ptr_array;
     double* new_array;
     int size;
-    printf("Введите размер массива > ");
+    printf("Г‚ГўГҐГ¤ГЁГІГҐ Г°Г Г§Г¬ГҐГ° Г¬Г Г±Г±ГЁГўГ  > ");
     scanf_s("%d", &size);
     ptr_array = (double*)malloc(size * sizeof(double));
     if (ptr_array == NULL) {
@@ -58,9 +58,9 @@ int main()
     }
     full_elements(ptr_array, size);
     new_array = calc_elements(ptr_array, size);
-    printf("\nИсходный массив:\n");
+    printf("\nГ€Г±ГµГ®Г¤Г­Г»Г© Г¬Г Г±Г±ГЁГў:\n");
     put_elements(ptr_array, size);
-    printf("Новый массив (сумма между первым и последним положительными):\n");
+    printf("ГЌГ®ГўГ»Г© Г¬Г Г±Г±ГЁГў (Г±ГіГ¬Г¬Г  Г¬ГҐГ¦Г¤Гі ГЇГҐГ°ГўГ»Г¬ ГЁ ГЇГ®Г±Г«ГҐГ¤Г­ГЁГ¬ ГЇГ®Г«Г®Г¦ГЁГІГҐГ«ГјГ­Г»Г¬ГЁ):\n");
     put_elements(new_array, 1);
     free(ptr_array);
     free(new_array);
